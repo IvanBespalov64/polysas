@@ -1,0 +1,367 @@
+{
+  "selected_model": "catboost",
+  "feature_count": 2480,
+  "model_bytes": 1466362,
+  "training_teacher_counts": {
+    "qwen/qwen3.8-flash": 102,
+    "deepseek/deepseek-v4.1-flash": 1698
+  },
+  "batch_average_ms_per_structure_including_features": 24.777236660011113,
+  "teacher_internal_validation": {
+    "model": "catboost",
+    "fit_seconds": 29.58325533400057,
+    "mean_exact_5q": 0.5374647887323943,
+    "mean_within1_ordinal_4q": 0.7169014084507042,
+    "mean_within2_ordinal_4q": 0.8711267605633803,
+    "mean_macro_f1_5q": 0.291485023344997,
+    "questions": {
+      "question_1": {
+        "n": 355,
+        "accuracy": 0.5943661971830986,
+        "macro_f1": 0.3307335229173637,
+        "exact": 0.5943661971830986,
+        "within_1": 0.7014084507042253,
+        "within_2": 0.8338028169014085
+      },
+      "question_2": {
+        "n": 355,
+        "accuracy": 0.5774647887323944,
+        "macro_f1": 0.3286483253588517,
+        "exact": 0.5774647887323944,
+        "within_1": 0.723943661971831,
+        "within_2": 0.8591549295774648
+      },
+      "question_3": {
+        "n": 355,
+        "accuracy": 0.447887323943662,
+        "macro_f1": 0.3402815604479228,
+        "exact": 0.447887323943662,
+        "within_1": 0.6957746478873239,
+        "within_2": 0.9070422535211268
+      },
+      "question_4": {
+        "n": 355,
+        "accuracy": 0.5887323943661972,
+        "macro_f1": 0.2989658925979681,
+        "exact": 0.5887323943661972,
+        "within_1": 0.7464788732394366,
+        "within_2": 0.8845070422535212
+      },
+      "question_5": {
+        "n": 355,
+        "accuracy": 0.4788732394366197,
+        "macro_f1": 0.15879581540287876
+      }
+    }
+  },
+  "grok_independent_holdout": {
+    "mean_exact_5q": 0.434,
+    "mean_within1_ordinal_4q": 0.595,
+    "mean_within2_ordinal_4q": 0.8699999999999999,
+    "mean_macro_f1_5q": 0.24996486702784235,
+    "questions": {
+      "question_1": {
+        "n": 200,
+        "accuracy": 0.445,
+        "macro_f1": 0.2853487886382623,
+        "exact": 0.445,
+        "within_1": 0.63,
+        "within_2": 0.88
+      },
+      "question_2": {
+        "n": 200,
+        "accuracy": 0.46,
+        "macro_f1": 0.2930316091954023,
+        "exact": 0.46,
+        "within_1": 0.64,
+        "within_2": 0.915
+      },
+      "question_3": {
+        "n": 200,
+        "accuracy": 0.35,
+        "macro_f1": 0.23931031219045726,
+        "exact": 0.35,
+        "within_1": 0.5,
+        "within_2": 0.82
+      },
+      "question_4": {
+        "n": 200,
+        "accuracy": 0.41,
+        "macro_f1": 0.2657286015672091,
+        "exact": 0.41,
+        "within_1": 0.61,
+        "within_2": 0.865
+      },
+      "question_5": {
+        "n": 200,
+        "accuracy": 0.505,
+        "macro_f1": 0.1664050235478807
+      }
+    }
+  },
+  "human_expert_holdout": {
+    "mean_exact_5q": 0.42105263157894735,
+    "mean_within1_ordinal_4q": 0.75,
+    "mean_within2_ordinal_4q": 0.9605263157894736,
+    "mean_macro_f1_5q": 0.27175355054302425,
+    "questions": {
+      "question_1": {
+        "n": 19,
+        "accuracy": 0.42105263157894735,
+        "macro_f1": 0.2464285714285714,
+        "exact": 0.42105263157894735,
+        "within_1": 0.7894736842105263,
+        "within_2": 0.9473684210526315
+      },
+      "question_2": {
+        "n": 19,
+        "accuracy": 0.42105263157894735,
+        "macro_f1": 0.25,
+        "exact": 0.42105263157894735,
+        "within_1": 0.7368421052631579,
+        "within_2": 0.9473684210526315
+      },
+      "question_3": {
+        "n": 19,
+        "accuracy": 0.3684210526315789,
+        "macro_f1": 0.40789473684210525,
+        "exact": 0.3684210526315789,
+        "within_1": 0.7368421052631579,
+        "within_2": 1.0
+      },
+      "question_4": {
+        "n": 19,
+        "accuracy": 0.42105263157894735,
+        "macro_f1": 0.16,
+        "exact": 0.42105263157894735,
+        "within_1": 0.7368421052631579,
+        "within_2": 0.9473684210526315
+      },
+      "question_5": {
+        "n": 19,
+        "accuracy": 0.47368421052631576,
+        "macro_f1": 0.29444444444444445
+      }
+    }
+  },
+  "majority_baseline": {
+    "teacher_validation": {
+      "mean_exact_5q": 0.45295774647887327,
+      "mean_within1_ordinal_4q": 0.6098591549295774,
+      "mean_within2_ordinal_4q": 0.7929577464788733,
+      "mean_macro_f1_5q": 0.13698309215365356,
+      "questions": {
+        "question_1": {
+          "n": 355,
+          "accuracy": 0.49859154929577465,
+          "macro_f1": 0.16635338345864661,
+          "exact": 0.49859154929577465,
+          "within_1": 0.5859154929577465,
+          "within_2": 0.7380281690140845
+        },
+        "question_2": {
+          "n": 355,
+          "accuracy": 0.5070422535211268,
+          "macro_f1": 0.16822429906542055,
+          "exact": 0.5070422535211268,
+          "within_1": 0.6169014084507042,
+          "within_2": 0.780281690140845
+        },
+        "question_3": {
+          "n": 355,
+          "accuracy": 0.4,
+          "macro_f1": 0.11428571428571428,
+          "exact": 0.4,
+          "within_1": 0.571830985915493,
+          "within_2": 0.8225352112676056
+        },
+        "question_4": {
+          "n": 355,
+          "accuracy": 0.543661971830986,
+          "macro_f1": 0.1760948905109489,
+          "exact": 0.543661971830986,
+          "within_1": 0.6647887323943662,
+          "within_2": 0.8309859154929577
+        },
+        "question_5": {
+          "n": 355,
+          "accuracy": 0.3154929577464789,
+          "macro_f1": 0.059957173447537475
+        }
+      }
+    },
+    "grok_holdout": {
+      "mean_exact_5q": 0.31500000000000006,
+      "mean_within1_ordinal_4q": 0.47125,
+      "mean_within2_ordinal_4q": 0.79,
+      "mean_macro_f1_5q": 0.10705971011510043,
+      "questions": {
+        "question_1": {
+          "n": 200,
+          "accuracy": 0.345,
+          "macro_f1": 0.12825278810408922,
+          "exact": 0.345,
+          "within_1": 0.475,
+          "within_2": 0.77
+        },
+        "question_2": {
+          "n": 200,
+          "accuracy": 0.4,
+          "macro_f1": 0.14285714285714285,
+          "exact": 0.4,
+          "within_1": 0.535,
+          "within_2": 0.875
+        },
+        "question_3": {
+          "n": 200,
+          "accuracy": 0.285,
+          "macro_f1": 0.08871595330739299,
+          "exact": 0.285,
+          "within_1": 0.355,
+          "within_2": 0.71
+        },
+        "question_4": {
+          "n": 200,
+          "accuracy": 0.34,
+          "macro_f1": 0.12686567164179105,
+          "exact": 0.34,
+          "within_1": 0.52,
+          "within_2": 0.805
+        },
+        "question_5": {
+          "n": 200,
+          "accuracy": 0.205,
+          "macro_f1": 0.04860699466508595
+        }
+      }
+    },
+    "human_holdout": {
+      "mean_exact_5q": 0.3684210526315789,
+      "mean_within1_ordinal_4q": 0.6842105263157895,
+      "mean_within2_ordinal_4q": 0.9210526315789473,
+      "mean_macro_f1_5q": 0.1343988603988604,
+      "questions": {
+        "question_1": {
+          "n": 19,
+          "accuracy": 0.3684210526315789,
+          "macro_f1": 0.1346153846153846,
+          "exact": 0.3684210526315789,
+          "within_1": 0.631578947368421,
+          "within_2": 0.8947368421052632
+        },
+        "question_2": {
+          "n": 19,
+          "accuracy": 0.3684210526315789,
+          "macro_f1": 0.1346153846153846,
+          "exact": 0.3684210526315789,
+          "within_1": 0.631578947368421,
+          "within_2": 0.8947368421052632
+        },
+        "question_3": {
+          "n": 19,
+          "accuracy": 0.3157894736842105,
+          "macro_f1": 0.12,
+          "exact": 0.3157894736842105,
+          "within_1": 0.7368421052631579,
+          "within_2": 0.9473684210526315
+        },
+        "question_4": {
+          "n": 19,
+          "accuracy": 0.42105263157894735,
+          "macro_f1": 0.14814814814814814,
+          "exact": 0.42105263157894735,
+          "within_1": 0.7368421052631579,
+          "within_2": 0.9473684210526315
+        },
+        "question_5": {
+          "n": 19,
+          "accuracy": 0.3684210526315789,
+          "macro_f1": 0.1346153846153846
+        }
+      }
+    }
+  },
+  "label_distribution": {
+    "qwen_train": {
+      "question_1": {
+        "3": 156,
+        "1": 460,
+        "2": 286,
+        "4": 898
+      },
+      "question_2": {
+        "3": 198,
+        "2": 317,
+        "1": 368,
+        "4": 917
+      },
+      "question_3": {
+        "3": 443,
+        "2": 228,
+        "1": 118,
+        "5": 718,
+        "4": 291,
+        "6": 2
+      },
+      "question_4": {
+        "3": 216,
+        "1": 313,
+        "2": 292,
+        "4": 979
+      },
+      "question_5": {
+        "6": 71,
+        "1": 614,
+        "3": 22,
+        "2": 605,
+        "4": 131,
+        "7": 245,
+        "5": 86,
+        "10": 4,
+        "8": 22
+      }
+    },
+    "grok_test": {
+      "question_1": {
+        "4": 69,
+        "2": 59,
+        "1": 46,
+        "3": 26
+      },
+      "question_2": {
+        "4": 80,
+        "2": 68,
+        "1": 25,
+        "3": 27
+      },
+      "question_3": {
+        "4": 14,
+        "3": 71,
+        "5": 57,
+        "2": 38,
+        "1": 20
+      },
+      "question_4": {
+        "4": 68,
+        "2": 57,
+        "1": 39,
+        "3": 36
+      },
+      "question_5": {
+        "5": 13,
+        "1": 96,
+        "2": 41,
+        "4": 21,
+        "3": 9,
+        "6": 10,
+        "8": 10
+      }
+    }
+  },
+  "notes": [
+    "Agreement with Grok is teacher agreement, not experimentally verified synthetic feasibility.",
+    "Human benchmark is small and was used earlier to assess teachers; it is not a fresh scientific test.",
+    "The 200 Grok labels are held out; no Grok label was used to train or select the student.",
+    "Batch latency includes descriptors and inference; no network, GPU or LLM required."
+  ]
+}

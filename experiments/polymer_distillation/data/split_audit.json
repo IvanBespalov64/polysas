@@ -1,0 +1,7 @@
+{
+  "train_n": 1800,
+  "grok_test_n": 200,
+  "max_cross_split_morgan_tanimoto": 0.8913043478260869,
+  "exact_overlap": 0,
+  "expert_overlap": 0
+}

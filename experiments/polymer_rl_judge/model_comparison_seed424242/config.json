@@ -1,0 +1,19 @@
+{
+  "models": {
+    "original_gpt2": "poge/data/sft",
+    "old_grpo_good325": "results_v3/poge_grpo_good325/best_agent",
+    "old_grpo_kl28_v2": "results_v3/poge_grpo_extract_klt28_v2/best_agent",
+    "old_sft_good325": "results_v3/poge_sft_dpo_good325/sft",
+    "old_dpo_good325": "results_v3/poge_sft_dpo_good325/dpo",
+    "new_grpo_weighted": "results_v3/llm_judge_rl/pilot_seed42/grpo_weighted/best_agent"
+  },
+  "seed": 424242,
+  "samples_per_model": 64,
+  "weights": [
+    0.2,
+    0.35,
+    0.2,
+    0.25
+  ],
+  "checkpoint_selection": "Archived best_agent/SFT/DPO; no selection on new judges."
+}

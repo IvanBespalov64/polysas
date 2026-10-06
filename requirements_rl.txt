@@ -1,0 +1,13 @@
+# Scoring functions (CPU)
+numpy
+pandas
+scikit-learn
+imbalanced-learn
+rdkit
+joblib
+
+# PoGE + PPO (GPU)
+torch
+transformers>=4.51.3
+sentencepiece
+tqdm

@@ -1,0 +1,64 @@
+{"smiles": "CCCCCCCCOP(=N*)(OCCCCCCCCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 2, "question_3": 1, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCOP(=N*)(C)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCCCCCCCCCcOP(=N*)(CCCCCCCC)*", "valid": false}
+{"smiles": "CCCCCCCCCCc1cc(sc1*)CCC[Si](C[Si](CCc1ccc(CC)C)C[Si](C)C)C[S \u2047 ]*", "valid": false}
+{"smiles": "CCCCOCCOCCOCCOP(=N*)(OCCCCCC)*", "valid": true, "train_prediction": {"question_1": 2, "question_2": 2, "question_3": 3, "question_4": 2, "question_5": 1}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCCCCCCSc1cc(sc1c1ccc(CCCCCCCC)c1ccc(F)c(c3ccc(CC)c)cc)c(C(CCCC(CC)CC)CCCCCC)c(C#N)c(#C*)c1CCCCCCCCCC", "valid": false}
+{"smiles": "CCCP(=N*)(C[Si](CCCCCCCCCCCCCCCCCCCCCCCC)C)C*", "valid": true, "train_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 4}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCc1cc(sc1c1c(c1CCCC)c1ccc(ccC(CC)CCCC)CC)C=#C*)c1ccc(s1)c1sc(cc1CCCCCCCCCCCC)c1ccc(s1)c1sc(c(c1CC)CCCCCC)*", "valid": false}
+{"smiles": "CCCCCCCCCCCP(=N*)(OCCCC)*", "valid": true, "train_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "COCCOCCOCCCP(=N*)(C)C*", "valid": true, "train_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 4}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCOP(=N*)(CCCCCCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 2, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "", "valid": false}
+{"smiles": "CCCCCCCOP(=N[NCCC)*", "valid": false}
+{"smiles": "CCCCSCC[Si](F)(CC*)CCCCCCCCCCCSc1cc(F)c(cc1F)(CC)c1ccccc1)*", "valid": false}
+{"smiles": "CCCCCCCCc1c(sc(c1CCCC(CCCC)CC)C[SH](CCCC[Si](CC*)CCCCCCCCC)CC[Si](CCCC[Si](SC)C)C)C*", "valid": true, "train_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCCCOCOP(=N*)(OCCOCCOCCOCC)*", "valid": true, "train_prediction": {"question_1": 3, "question_2": 3, "question_3": 4, "question_4": 4, "question_5": 3}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCC[Si](CCCCCCCCNc1cccCCCCCCCCCCCC[Si](CCCCCF)(CC)SC)C*", "valid": false}
+{"smiles": "CCCCCCCCc1c(sc(c1c1 \u2047 ccc(cccc(CCCC)cc)cC#C[Si](C(CCCCCC)(CCCCCC)CCCC)C(C*)(C)C)C[Si](CCCCCCCCC)S*", "valid": false}
+{"smiles": "CCCCCCOP(=N*)(OCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 2, "question_3": 1, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCCCCCOc", "valid": false}
+{"smiles": "CCCCCCCCCc1c(sc(c1CCCCCCCCCCCC)c1ccc(s1)c1ccc(s1)CCSCC[Si](CCCC)(CCCC)CCCC)C#C[Si](CC[Si](CC*)(CCCCC)(CCCC)CCCCCC", "valid": false}
+{"smiles": "ClCCOCOP(=N*)(SC)*", "valid": true, "train_prediction": {"question_1": 3, "question_2": 3, "question_3": 4, "question_4": 4, "question_5": 5}, "audit_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}}
+{"smiles": "CCOCCNP(=N*)(CCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "COCCOCCOP(=N*)(OCCCCCCCC[SiHC)CCCCC", "valid": false}
+{"smiles": "CCCCPCN1C(*)CC[Si](CCCCCCCCCCCCCC)*", "valid": false}
+{"smiles": "CCCCCCCCCCCCCCcOP(=N*)(OCCCCCCC)*", "valid": false}
+{"smiles": "COc", "valid": false}
+{"smiles": "CCCCCCCCCCP(=N*)(C)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 2, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCOP(=N*)(OCCO)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 2, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCCOP(=P(=)N[OCCC[S \u2047 ]F)CC*", "valid": false}
+{"smiles": "CCP(=N*)(CCCCCCCCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 2, "question_3": 2, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}}
+{"smiles": "CCCCCOP(=N*)(OCCOCCOCCOCC)C*", "valid": true, "train_prediction": {"question_1": 4, "question_2": 4, "question_3": 4, "question_4": 4, "question_5": 2}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCCCCCCCNNP(=N*)(OCC)C*", "valid": true, "train_prediction": {"question_1": 3, "question_2": 3, "question_3": 3, "question_4": 3, "question_5": 6}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCCCCCCCOCCOCCOCCOCCOP(=N*)(C)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}}
+{"smiles": "CCCCCCCCCCCCCOCCOP(=N*)(OCCCCCCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 2, "question_3": 3, "question_4": 2, "question_5": 1}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCCCCCCCOP(=N*)(OCCCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 2, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}}
+{"smiles": "CCCCCCCCCCCCc1c(sc(c1CC=CC=C=C=C(F)CCCCCCCC)c1ccc(c2sc(cc1C*)CC)c1ccc(s1)c1ccc(s1)c1sc(cc1CCCCCC)c1ccccc1)c1ccc(s1)c1sc(c(c1CCCCCCCC)CCCCCC)*", "valid": false}
+{"smiles": "CCCCCCCCCOP(=N*)(OCCCCCCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 2, "question_3": 2, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCOCCOP(=N*)(C)*", "valid": true, "train_prediction": {"question_1": 2, "question_2": 2, "question_3": 3, "question_4": 2, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCOP(=N*)(C)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "N", "valid": false}
+{"smiles": "CCCCCCCCCCOCOP(=N*)(C)*", "valid": true, "train_prediction": {"question_1": 3, "question_2": 3, "question_3": 4, "question_4": 3, "question_5": 5}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCOP(=N*)(Br)*", "valid": true, "train_prediction": {"question_1": 4, "question_2": 4, "question_3": 4, "question_4": 4, "question_5": 3}, "audit_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}}
+{"smiles": "CCCCOCCOP(=N*)(OCCOC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCCCCOP(=N*)(CCCSCC)*", "valid": true, "train_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCCCOCOCCOP(=N*)(OCC)*", "valid": true, "train_prediction": {"question_1": 3, "question_2": 3, "question_3": 3, "question_4": 3, "question_5": 4}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCCCCCCc1sc(c(c1C(CCCCCCCCCC)C[C \u2047 ccc1C=C(=c \u2047 scsc(ccSC(ccSCCCCC)CC[Si](CCCC[C[C \u2047 ]CCC(C)C)C*)C)CC(CC)CCCCCCCC)C", "valid": false}
+{"smiles": "CCCCCCCcOCCOP(=N*)([CCCCF)[Si](C)(C)*", "valid": false}
+{"smiles": "CCCCCCCCCCCCNP(=N*)(Oc)CCCCC*", "valid": false}
+{"smiles": "CCCCCCCCCCCCCCOP(=N*)(OCC1CCCCCCCCCCCCCC)*", "valid": false}
+{"smiles": "CCCCCCCP(=Occcc*", "valid": false}
+{"smiles": "CCCCP(=N*)(C[Si](CCCCCCCCCC)C[Si](CC(CCC)CC)CC)C*", "valid": true, "train_prediction": {"question_1": 2, "question_2": 3, "question_3": 3, "question_4": 4, "question_5": 7}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCOP(=NF)C)C*", "valid": false}
+{"smiles": "CCCCCCCCCCCCSc1cc(sc1*)c1c1cc(CC)c(ccC=C*)Br)c1ccc(s1)c1ccccc1", "valid": false}
+{"smiles": "CCCCCCNP(=N*)(F)C*", "valid": true, "train_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 4}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCCP([N*)(NCCCC)C*", "valid": false}
+{"smiles": "CCCCCCCOc", "valid": false}
+{"smiles": "CCCCCCCCCCc1ccc(sc(c(c1SCC)CCCCCc1ccc(c)c(C)c1Cc1ccc(s1)cCC)CF)c1ccc(s1)c*)([", "valid": false}
+{"smiles": "CCCCCCCCCCCCCCOP(=N*)(OCCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 2, "question_3": 1, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCCCCCCCCCP(=N*)(CCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 1, "question_3": 2, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 1, "question_2": 1, "question_3": 1, "question_4": 1, "question_5": 1}}
+{"smiles": "OCCCCCCCCCCOP(=N*)(CSS)*", "valid": true, "train_prediction": {"question_1": 2, "question_2": 3, "question_3": 2, "question_4": 3, "question_5": 6}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCCCCCCCCOCCOP(=N*)(CCCCCC)*", "valid": true, "train_prediction": {"question_1": 1, "question_2": 2, "question_3": 2, "question_4": 1, "question_5": 1}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}
+{"smiles": "CCCCOP(=N*)(OC)*", "valid": true, "train_prediction": {"question_1": 2, "question_2": 2, "question_3": 3, "question_4": 2, "question_5": 1}, "audit_prediction": {"question_1": 4, "question_2": 4, "question_3": 5, "question_4": 4, "question_5": 2}}
+{"smiles": "CCCNOP(=N*)(CCCCCC)*", "valid": true, "train_prediction": {"question_1": 3, "question_2": 4, "question_3": 3, "question_4": 3, "question_5": 6}, "audit_prediction": {"question_1": 2, "question_2": 2, "question_3": 2, "question_4": 2, "question_5": 1}}

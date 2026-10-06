@@ -1,0 +1,222 @@
+{
+  "model": "xgboost",
+  "configuration": {
+    "n_splits": 5,
+    "seed": 42,
+    "similarity_threshold": 0.8,
+    "models": [
+      "catboost",
+      "catboost_balanced",
+      "xgboost",
+      "xgboost_balanced",
+      "lightgbm",
+      "lightgbm_balanced",
+      "extratrees"
+    ],
+    "teacher_counts": {
+      "qwen/qwen3.8-flash": 102,
+      "deepseek/deepseek-v4.1-flash": 1698,
+      "x-ai/grok-4.7": 200
+    },
+    "rows_sha256": "6e9a0f6fb99160b5181798e840140270a1e48da0c4ae28fc0d26db39e01506e4",
+    "code_sha256": "390d01eaf9f75874655f94d6a2fce1f2d504ddca74eac8e7c57d268fa374c82a",
+    "policy": "Fixed hyperparameters; no label-based feature selection. All 2000 labels rotate through held-out folds. The former 200 Grok holdout is now part of this CV sample; its old holdout result remains a separate historical experiment."
+  },
+  "policy": "Same saved outer group folds and full features. Random label-blind nested whole-group training subsets, seed=42+fold. Test membership unchanged at every size; no test labels used for subsampling.",
+  "results": [
+    {
+      "target_n": 250,
+      "actual_train_n": [
+        250,
+        250,
+        251,
+        250,
+        250
+      ],
+      "test_fold_summary": {
+        "mean_exact_5q": {
+          "mean": 0.4469339788656191,
+          "std": 0.01805707642203286,
+          "variance": 0.000326058008911135
+        },
+        "mean_within1_ordinal_4q": {
+          "mean": 0.6575404145606397,
+          "std": 0.02586602442155721,
+          "variance": 0.000669051219376594
+        },
+        "mean_within2_ordinal_4q": {
+          "mean": 0.858575359969282,
+          "std": 0.025080151260536962,
+          "variance": 0.0006290139872514137
+        },
+        "mean_macro_f1_5q": {
+          "mean": 0.2703408664609145,
+          "std": 0.027440593861933288,
+          "variance": 0.0007529861914955708
+        }
+      },
+      "train_fold_summary": {
+        "mean_exact_5q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        },
+        "mean_within1_ordinal_4q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        },
+        "mean_within2_ordinal_4q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        },
+        "mean_macro_f1_5q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        }
+      }
+    },
+    {
+      "target_n": 500,
+      "actual_train_n": [
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "test_fold_summary": {
+        "mean_exact_5q": {
+          "mean": 0.4618187621629219,
+          "std": 0.01629612812977662,
+          "variance": 0.0002655637920220968
+        },
+        "mean_within1_ordinal_4q": {
+          "mean": 0.6647946228244473,
+          "std": 0.021157977574457063,
+          "variance": 0.0004476600150412279
+        },
+        "mean_within2_ordinal_4q": {
+          "mean": 0.8600448483880593,
+          "std": 0.01883458350523188,
+          "variance": 0.00035474153581555284
+        },
+        "mean_macro_f1_5q": {
+          "mean": 0.27213175853732824,
+          "std": 0.011828000727662533,
+          "variance": 0.0001399016012135854
+        }
+      },
+      "train_fold_summary": {
+        "mean_exact_5q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        },
+        "mean_within1_ordinal_4q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        },
+        "mean_within2_ordinal_4q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        },
+        "mean_macro_f1_5q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        }
+      }
+    },
+    {
+      "target_n": 1000,
+      "actual_train_n": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "test_fold_summary": {
+        "mean_exact_5q": {
+          "mean": 0.49475112761499174,
+          "std": 0.010795120107699561,
+          "variance": 0.00011653461813965938
+        },
+        "mean_within1_ordinal_4q": {
+          "mean": 0.6880173357934253,
+          "std": 0.007916711736216235,
+          "variance": 6.267432471434388e-05
+        },
+        "mean_within2_ordinal_4q": {
+          "mean": 0.872037804410259,
+          "std": 0.012324190108744968,
+          "variance": 0.00015188566183648732
+        },
+        "mean_macro_f1_5q": {
+          "mean": 0.2926538294420172,
+          "std": 0.007274474510044027,
+          "variance": 5.291797939728029e-05
+        }
+      },
+      "train_fold_summary": {
+        "mean_exact_5q": {
+          "mean": 0.9994799999999999,
+          "std": 0.0005019960159204874,
+          "variance": 2.5200000000004217e-07
+        },
+        "mean_within1_ordinal_4q": {
+          "mean": 0.9997498998998999,
+          "std": 0.0004331210715624183,
+          "variance": 1.8759386263137747e-07
+        },
+        "mean_within2_ordinal_4q": {
+          "mean": 1.0,
+          "std": 0.0,
+          "variance": 0.0
+        },
+        "mean_macro_f1_5q": {
+          "mean": 0.9995688393283757,
+          "std": 0.0004941621278204059,
+          "variance": 2.4419620857199117e-07
+        }
+      }
+    },
+    {
+      "target_n": "all_outer_training",
+      "actual_train_n": [
+        1602,
+        1609,
+        1594,
+        1607,
+        1588
+      ],
+      "test_fold_summary": {
+        "mean_exact_5q": {
+          "mean": 0.505797917115473,
+          "std": 0.017160326155390506,
+          "variance": 0.0002944767937593795
+        },
+        "mean_within1_ordinal_4q": {
+          "mean": 0.7047036935646551,
+          "std": 0.012851743935152074,
+          "variance": 0.0001651673221747181
+        },
+        "mean_within2_ordinal_4q": {
+          "mean": 0.876842366149804,
+          "std": 0.009377697503821104,
+          "variance": 8.794121047317257e-05
+        },
+        "mean_macro_f1_5q": {
+          "mean": 0.30234816419350674,
+          "std": 0.016166732676895598,
+          "variance": 0.0002613632454462039
+        }
+      }
+    }
+  ]
+}

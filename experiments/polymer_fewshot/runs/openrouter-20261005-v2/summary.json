@@ -1,0 +1,32 @@
+[
+  {
+    "model": "qwen/qwen3.8-flash",
+    "status": "complete",
+    "requests_logged": 399,
+    "valid": 393,
+    "prompt_tokens": 584143,
+    "completion_tokens": 414553,
+    "reported_cost_usd": 0.214505136,
+    "usage_with_cost": 393
+  },
+  {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "status": "complete",
+    "requests_logged": 399,
+    "valid": 392,
+    "prompt_tokens": 605200,
+    "completion_tokens": 1347123,
+    "reported_cost_usd": 1.318543028,
+    "usage_with_cost": 399
+  },
+  {
+    "model": "qwen/qwen3.8-max-0902",
+    "status": "complete",
+    "requests_logged": 399,
+    "valid": 391,
+    "prompt_tokens": 586682,
+    "completion_tokens": 671396,
+    "reported_cost_usd": 4.570956,
+    "usage_with_cost": 391
+  }
+]

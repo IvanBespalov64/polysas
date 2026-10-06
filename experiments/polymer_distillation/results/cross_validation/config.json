@@ -1,0 +1,22 @@
+{
+  "n_splits": 5,
+  "seed": 42,
+  "similarity_threshold": 0.8,
+  "models": [
+    "catboost",
+    "catboost_balanced",
+    "xgboost",
+    "xgboost_balanced",
+    "lightgbm",
+    "lightgbm_balanced",
+    "extratrees"
+  ],
+  "teacher_counts": {
+    "qwen/qwen3.8-flash": 102,
+    "deepseek/deepseek-v4.1-flash": 1698,
+    "x-ai/grok-4.7": 200
+  },
+  "rows_sha256": "6e9a0f6fb99160b5181798e840140270a1e48da0c4ae28fc0d26db39e01506e4",
+  "code_sha256": "390d01eaf9f75874655f94d6a2fce1f2d504ddca74eac8e7c57d268fa374c82a",
+  "policy": "Fixed hyperparameters; no label-based feature selection. All 2000 labels rotate through held-out folds. The former 200 Grok holdout is now part of this CV sample; its old holdout result remains a separate historical experiment."
+}

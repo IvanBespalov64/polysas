@@ -1,0 +1,11 @@
+{
+  "n": 64,
+  "valid": 0.78125,
+  "unique": 1.0,
+  "novel_vs_labeled": 1.0,
+  "reward_mean": 0.4848958333333333,
+  "reward_std": 0.4433705219168964,
+  "reward_max": 1.0,
+  "reward_p90": 1.0,
+  "shaped_mean": 0.4848958333333333
+}

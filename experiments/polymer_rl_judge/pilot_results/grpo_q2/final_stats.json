@@ -1,0 +1,20 @@
+{
+  "n": 64,
+  "valid": 0.859375,
+  "unique": 1.0,
+  "novel_vs_labeled": 0.984375,
+  "reward_mean": 0.4375,
+  "reward_std": 0.4161455074049621,
+  "reward_max": 1.0,
+  "reward_p90": 1.0,
+  "intdiv": 0.8712590549939038,
+  "shaped_mean": 0.4375,
+  "kl_target": null,
+  "extract_metric": 1.0567703923483633,
+  "gpu": {
+    "allocated": 130.12939453125,
+    "reserved": 490.0,
+    "peak": 411.14453125
+  },
+  "wall_s": 1730.0902783870697
+}

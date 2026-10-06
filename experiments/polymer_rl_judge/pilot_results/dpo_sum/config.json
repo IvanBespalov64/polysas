@@ -1,0 +1,12 @@
+{
+  "steps": 24,
+  "batch_size": 16,
+  "seed": 42,
+  "lr": 2e-06,
+  "beta": 0.1,
+  "final_samples": 64,
+  "output_dir": "/home/yagr/PolySAS/results_v3/llm_judge_rl/pilot_seed42/dpo_sum",
+  "profile": "sum",
+  "algorithm": "online_DPO",
+  "reference": "original_PoGE_prior"
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "a1cc338a4e0ddd6b",
+    "smiles": "*Cc1ccccc1CCCNC(=O)CCCCC(=O)N*",
+    "gold": {
+      "question_1": 2,
+      "question_2": 2,
+      "question_3": 3,
+      "question_4": 2,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 1,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 1
+    }
+  },
+  {
+    "id": "f3c6b5183dc0dd18",
+    "smiles": "*c1ccc(C(C)(C)c2ccc(C(=O)c3ccc(S(*)(=O)=O)cc3)cc2)cc1",
+    "gold": {
+      "question_1": 2,
+      "question_2": 2,
+      "question_3": 3,
+      "question_4": 2,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 1,
+      "question_2": 1,
+      "question_3": 5,
+      "question_4": 1,
+      "question_5": 1
+    }
+  },
+  {
+    "id": "19c9f6b9cd223a80",
+    "smiles": "*c1ccc(-n2nc(-c3ccc(C4(c5ccc(NC(=O)c6ccc(C(=O)Nc7nc(*)cs7)cc6)cc5)c5ccccc5-c5ccccc54)cc3)c3ccccc32)c(C(F)(F)F)c1",
+    "gold": {
+      "question_1": 2,
+      "question_2": 2,
+      "question_3": 3,
+      "question_4": 3,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "5a640eaad81917f7",
+    "smiles": "*C(=O)c1ccc2c(c1)C(=O)N(c1ccc(C3(C)CCc4c(C)c(N5C(=O)c6ccc(C#N)cc6C5=O)c(C)c(*)c4C3(C)C)c(C)c1)C2=O",
+    "gold": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "797f28061a0729aa",
+    "smiles": "*C(=O)c1ccc2c(c1)C(=O)N(c1ccc(Oc3cccc(C)c3N3C(=O)c4ccc(Oc5cccc(N6C(=O)c7ccc(*)cc7C6=O)c5)cc4C3=O)cc1)C2=O",
+    "gold": {
+      "question_1": 3,
+      "question_2": 3,
+      "question_3": 4,
+      "question_4": 3,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "e53abddef5ace457",
+    "smiles": "*c1ccc2sc(-c3ccc(-c4ccc(-c5cc(OCCCCCCCCCCCC)c(-c6ccc(*)s6)cc5OCCCCCCCC)s4)cc3)nc2c1",
+    "gold": {
+      "question_1": 3,
+      "question_2": 3,
+      "question_3": 4,
+      "question_4": 3,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 2,
+      "question_2": 4,
+      "question_3": 3,
+      "question_4": 4,
+      "question_5": 1
+    }
+  },
+  {
+    "id": "b7228bc183a9bd13",
+    "smiles": "*OC(*)COc1c(C)cc(Cc2cc(C)c(OCc3ccc(C=CNc4cccc(C#N)c4)cc3)c(C)c2)cc1C",
+    "gold": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 4,
+      "question_4": 4,
+      "question_5": 8
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 3,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "ae778376cf980463",
+    "smiles": "*C(=O)c1ccc2c(c1)C(=O)N(c1ccc(Oc3ccc(C(=O)c4ccc(Oc5ccc(N6C(=O)c7ccc(*)cc7C6=O)cc5O)cc4)cc3)c(-c3ccc(O)cc3)c1)C2=O",
+    "gold": {
+      "question_1": null,
+      "question_2": null,
+      "question_3": null,
+      "question_4": null,
+      "question_5": null
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "8d979a70adccc235",
+    "smiles": "*n1nc(N(CCCC)CCCCCCCCCCCC)nc1Nn1c(=O)c2cc3c(=O)n(*)c(=O)c3cc2c1=O",
+    "gold": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "4f5d25bbdab3a269",
+    "smiles": "*c1ccc(Oc2ccc(S(=O)(=O)c3ccc(Nc4cc5c(cc4Oc4ccc(*)cc4)C(=O)N(C(CCCC)CCCCCCC)C5=O)cc3)cc2)cc1",
+    "gold": {
+      "question_1": 3,
+      "question_2": 3,
+      "question_3": 4,
+      "question_4": 3,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "960e31818c1ac0b7",
+    "smiles": "*c1ccc(Oc2ccc(N3C(=O)c4ccc(Oc5ccc(P(=O)(c6ccccc6)c6ccc(N7C(=O)c8ccc(Oc9ccc%10c(c9)C(=O)N(*)C%10=O)cc8C7=O)cc6)cc5)cc4C3=O)cc2)cc1",
+    "gold": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "9d621adf1f41bac8",
+    "smiles": "*CC(*)(C)C(=O)NCCCNS(=O)(=O)CCO",
+    "gold": {
+      "question_1": 1,
+      "question_2": 1,
+      "question_3": 3,
+      "question_4": 2,
+      "question_5": 1
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 1
+    }
+  },
+  {
+    "id": "f0b77a21eb358361",
+    "smiles": "*Oc1ccc(NC(=O)c2ccc(OC(=O)c3cc(OCCCC)c(*)cc3OC)cc2)cc1",
+    "gold": {
+      "question_1": 3,
+      "question_2": 3,
+      "question_3": 4,
+      "question_4": 3,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 2,
+      "question_3": 3,
+      "question_4": 4,
+      "question_5": 1
+    }
+  },
+  {
+    "id": "8345d75f533214ac",
+    "smiles": "*C=C(C(=O)OCC)C1CC(*)C(C(=O)OCCC)C1C(=O)O",
+    "gold": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "fb44cdc3fafef1c1",
+    "smiles": "*CC(C)(C)C(=O)OCC[N+](C)(C)CCCn1c(=O)c2cc3c(=O)n(*)c(=O)c3cc2c1=O",
+    "gold": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "2a43ed03f867352a",
+    "smiles": "*c1ccc(-c2sc(-c3sc(-c4cc(CCCCCCCC)c(*)s4)cc3CCCCCCCC)cc2CCCCCCCC)cc1",
+    "gold": {
+      "question_1": 2,
+      "question_2": 2,
+      "question_3": 4,
+      "question_4": 3,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 1,
+      "question_2": 1,
+      "question_3": 3,
+      "question_4": 1,
+      "question_5": 1
+    }
+  },
+  {
+    "id": "e45c16049d74aa2f",
+    "smiles": "*CCCCOC(=O)OCC1OC(OCc2ccc([N+](=O)[O-])cc2)OC(=O)C1*",
+    "gold": {
+      "question_1": null,
+      "question_2": null,
+      "question_3": null,
+      "question_4": 4,
+      "question_5": 2
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "d73faeeb05e5b05d",
+    "smiles": "*N=P(*)(Oc1ccc(C)cc1)Oc1ccc(N=Cc2ccc(OCC)cc2)cc1",
+    "gold": {
+      "question_1": 2,
+      "question_2": 2,
+      "question_3": 4,
+      "question_4": 2,
+      "question_5": 7
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 1
+    }
+  },
+  {
+    "id": "ca9a0f6c761d31b8",
+    "smiles": "*CCCCP(CCCCCCSCCCCCCCCCCCCCCCC)S*",
+    "gold": {
+      "question_1": 3,
+      "question_2": 3,
+      "question_3": 4,
+      "question_4": null,
+      "question_5": null
+    },
+    "prediction": {
+      "question_1": 1,
+      "question_2": 1,
+      "question_3": 2,
+      "question_4": 1,
+      "question_5": 1
+    }
+  },
+  {
+    "id": "31f948d4a727600e",
+    "smiles": "*C(=O)Nc1ccc(Cc2ccc(NC(=O)OCCOCCOC(=O)Oc3ccc(-c4nc(-c5ccc(N=Nc6ccc(C)cc6)cc5)c(-c5ccc(N6C(=O)c7ccc(*)cc7C6=O)cc5)[nH]4)cc3)cc2)cc1",
+    "gold": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    },
+    "prediction": {
+      "question_1": 4,
+      "question_2": 4,
+      "question_3": 5,
+      "question_4": 4,
+      "question_5": 2
+    }
+  },
+  {
+    "id": "7aad7d2fc02c9f90",
+    "smiles": "*CC(*)(F)C(=O)OC(C)C(F)(F)F",
+    "gold": {
+      "question_1": 1,
+      "question_2": 1,
+      "question_3": 1,
+      "question_4": 1,
+      "question_5": 1
+    },
+    "prediction": {
+      "question_1": 1,
+      "question_2": 1,
+      "question_3": 1,
+      "question_4": 4,
+      "question_5": 1
+    }
+  }
+]
