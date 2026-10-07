@@ -7,6 +7,9 @@ from pathlib import Path
 
 def summarize(base):
     status=json.loads((base/'status.json').read_text());rows=[]
+    config=json.loads((base/'config.json').read_text()) if (base/'config.json').exists() else {}
+    training=config.get('train_judge','deepseek/deepseek-v4.1-flash')
+    auditor=config.get('audit_judge','qwen/qwen3.8-flash')
     prior=status.get('prior_baseline',{}).get('metrics',{}).get('audit',{})
     for name,result in status.items():
         if result['status']!='complete':continue
@@ -22,15 +25,15 @@ def summarize(base):
         with (base/'comparison.csv').open('w',newline='') as f:
             w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
     text=['# PoGE: GRPO / PPO / DPO с LLM-as-judge','',
-          'DeepSeek задаёт награду обучения; Qwen Flash оценивает те же итоговые структуры, не видя метода или профиля. Веса Q1/Q2/Q3/Q4: 20%/35%/20%/25%; Q5 — только категориальная причина отказа.',
+          f'{training} задаёт награду обучения; {auditor} оценивает те же итоговые структуры, не видя метода или профиля. Веса Q1/Q2/Q3/Q4: 20%/35%/20%/25%; Q5 — только категориальная причина отказа.',
           'Метрики награды и строгой реалистичности включают все генерации: недопустимые SMILES дают 0. Строгое условие: Q1/Q2/Q4 ≤2, Q3 ≤3, Q5=1.', '',
-          '| Условие | N | Валидные | Уникальные | DeepSeek взвешенная | Qwen взвешенная | Qwen строгое условие |',
+          f'| Условие | N | Валидные | Уникальные | {training} взвешенная | {auditor} взвешенная | Аудитор: строгое условие |',
           '|---|---:|---:|---:|---:|---:|---:|']
     for r in rows:
         text.append('| '+r['arm']+' | '+str(r['n'])+' | '+' | '.join(f'{r[k]:.1%}' for k in ['valid','unique','train_weighted_reward','audit_weighted_reward','audit_strict_feasibility_rate'])+' |')
     text+=['','## Проверка критериев отдельно','',
            'GRPO q1/q2/q3/q4 показывает, как максимизация одного критерия меняет независимые оценки остальных. В таблице средняя полезность, включая нули за недопустимые генерации.', '',
-           '| Условие | Qwen Q1 | Qwen Q2 | Qwen Q3 | Qwen Q4 |',
+           '| Условие | Аудитор Q1 | Аудитор Q2 | Аудитор Q3 | Аудитор Q4 |',
            '|---|---:|---:|---:|---:|']
     for r in rows:
         if r['arm'].startswith('grpo_q') or r['arm']=='prior_baseline':

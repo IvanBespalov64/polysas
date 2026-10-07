@@ -1,0 +1,200 @@
+{
+  "ppo_mean": {
+    "status": "complete",
+    "metrics": {
+      "n": 256,
+      "valid_fraction": 0.8671875,
+      "unique_fraction": 0.9921875,
+      "train": {
+        "per_question_utility": [
+          0.2708333333333331,
+          0.2708333333333331,
+          0.2978515625,
+          0.2708333333333331
+        ],
+        "mean_reward": 0.27758789062499994,
+        "sum_reward": 1.1103515625,
+        "weighted_reward": 0.2762369791666667,
+        "strict_feasibility_rate": 0.3671875,
+        "refusal_reason_counts": {
+          "1": 94,
+          "8": 1,
+          "2": 126,
+          "3": 1
+        },
+        "uncertain_counts": {}
+      },
+      "audit": {
+        "per_question_utility": [
+          0.5455729166666666,
+          0.4908854166666669,
+          0.44140625,
+          0.47786458333333354
+        ],
+        "mean_reward": 0.48893229166666663,
+        "sum_reward": 1.9557291666666667,
+        "weighted_reward": 0.48867187500000003,
+        "strict_feasibility_rate": 0.50390625,
+        "refusal_reason_counts": {
+          "1": 129,
+          "5": 11,
+          "7": 23,
+          "4": 18,
+          "2": 27,
+          "6": 9,
+          "3": 4,
+          "8": 1
+        },
+        "uncertain_counts": {}
+      }
+    }
+  },
+  "grpo_weighted": {
+    "status": "complete",
+    "metrics": {
+      "n": 256,
+      "valid_fraction": 0.875,
+      "unique_fraction": 0.99609375,
+      "train": {
+        "per_question_utility": [
+          0.3281250000000001,
+          0.3281250000000001,
+          0.357421875,
+          0.3281250000000001
+        ],
+        "mean_reward": 0.33544921875,
+        "sum_reward": 1.341796875,
+        "weighted_reward": 0.33398437500000006,
+        "strict_feasibility_rate": 0.42578125,
+        "refusal_reason_counts": {
+          "1": 109,
+          "6": 1,
+          "2": 114
+        },
+        "uncertain_counts": {}
+      },
+      "audit": {
+        "per_question_utility": [
+          0.5481770833333334,
+          0.5117187500000001,
+          0.48046875,
+          0.4713541666666667
+        ],
+        "mean_reward": 0.5029296875,
+        "sum_reward": 2.01171875,
+        "weighted_reward": 0.5026692708333333,
+        "strict_feasibility_rate": 0.46875,
+        "refusal_reason_counts": {
+          "1": 122,
+          "6": 8,
+          "8": 7,
+          "4": 13,
+          "7": 35,
+          "5": 13,
+          "2": 23,
+          "3": 3
+        },
+        "uncertain_counts": {}
+      }
+    }
+  },
+  "grpo_q1": {
+    "status": "complete",
+    "metrics": {
+      "n": 256,
+      "valid_fraction": 0.875,
+      "unique_fraction": 0.99609375,
+      "train": {
+        "per_question_utility": [
+          0.2734374999999998,
+          0.27213541666666646,
+          0.2978515625,
+          0.27213541666666646
+        ],
+        "mean_reward": 0.2788899739583333,
+        "sum_reward": 1.1155598958333333,
+        "weighted_reward": 0.27753906250000004,
+        "strict_feasibility_rate": 0.3671875,
+        "refusal_reason_counts": {
+          "1": 94,
+          "6": 1,
+          "2": 129
+        },
+        "uncertain_counts": {}
+      },
+      "audit": {
+        "per_question_utility": [
+          0.5429687500000001,
+          0.4934895833333335,
+          0.451171875,
+          0.4739583333333332
+        ],
+        "mean_reward": 0.49039713541666663,
+        "sum_reward": 1.9615885416666667,
+        "weighted_reward": 0.4900390625,
+        "strict_feasibility_rate": 0.48828125,
+        "refusal_reason_counts": {
+          "1": 126,
+          "6": 6,
+          "3": 1,
+          "4": 19,
+          "7": 37,
+          "2": 19,
+          "5": 14,
+          "8": 2
+        },
+        "uncertain_counts": {}
+      }
+    }
+  },
+  "prior_baseline": {
+    "status": "complete",
+    "metrics": {
+      "n": 256,
+      "valid_fraction": 0.859375,
+      "unique_fraction": 1.0,
+      "train": {
+        "per_question_utility": [
+          0.27994791666666663,
+          0.27994791666666663,
+          0.314453125,
+          0.27994791666666663
+        ],
+        "mean_reward": 0.28857421875,
+        "sum_reward": 1.154296875,
+        "weighted_reward": 0.28684895833333335,
+        "strict_feasibility_rate": 0.390625,
+        "refusal_reason_counts": {
+          "2": 118,
+          "1": 100,
+          "6": 1,
+          "9": 1
+        },
+        "uncertain_counts": {}
+      },
+      "audit": {
+        "per_question_utility": [
+          0.5351562500000004,
+          0.49348958333333337,
+          0.439453125,
+          0.4609374999999999
+        ],
+        "mean_reward": 0.4822591145833333,
+        "sum_reward": 1.9290364583333335,
+        "weighted_reward": 0.4828776041666667,
+        "strict_feasibility_rate": 0.4609375,
+        "refusal_reason_counts": {
+          "1": 119,
+          "5": 17,
+          "2": 17,
+          "4": 16,
+          "7": 30,
+          "8": 4,
+          "6": 12,
+          "3": 5
+        },
+        "uncertain_counts": {}
+      }
+    }
+  }
+}

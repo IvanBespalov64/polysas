@@ -1,8 +1,8 @@
 {
-  "experiments/polymer_rl_judge/README.md": "5dbb1a1d64d2951c555b79661f70708126f903f767c700be56f3689577604ff3",
+  "experiments/polymer_rl_judge/README.md": "dbb09b49395fa2111311a62eca37f0ed3db2919990f76938500a9732ce4da2f2",
   "experiments/polymer_rl_judge/bridge.py": "0ab9990b7fe7181f46bd35d7e392df8f820d8d9a76d21ecc937adbb22e69a6e4",
   "experiments/polymer_rl_judge/compare_models.py": "ce75353889afb9834061b3350fac3f10e65c80e4693132ac52a9baf39195b209",
-  "experiments/polymer_rl_judge/judge_node.py": "0b9c7dcdc8e114b61c1fc2bd9142dc71910f16aae703ae1ef184e0c0e02e08ef",
+  "experiments/polymer_rl_judge/judge_node.py": "acbe950b9c19f6b26efa2c52b35a411e59d321457cfa3977592ea47f8533fbd3",
   "experiments/polymer_rl_judge/launch_pilot.sh": "6be11a7d386a25de10d194f85ebd762d43dff4fcc73dbafbc78a125f1d74ccb6",
   "experiments/polymer_rl_judge/model_comparison_seed424242/REPORT.md": "cae4b748559db6a877fb9b35999a4e7bff4532c64a210a5126e7122c73c1d6ce",
   "experiments/polymer_rl_judge/model_comparison_seed424242/comparison.csv": "df88ec6c7f97ca46ce21b6758c8945afb74228d349fdb6090b0e306c49e5a52c",
@@ -171,8 +171,16 @@
   "experiments/polymer_rl_judge/pilot_results/status.json": "3ac97a6d5ebb71049c242fe713b4b8cb576abd161b3932527057fad17849a418",
   "experiments/polymer_rl_judge/reward.py": "752e0a18572b71ec47d7b39b9cc2c79668d57095948b44b9dab4e06eb7d282b1",
   "experiments/polymer_rl_judge/run_dpo.py": "5e573e2b783148417f75fc652c3f0797cd9db1ee81295956f4726a914eb815bc",
-  "experiments/polymer_rl_judge/run_grid.py": "b5141ec9393b7a46ca314563cb1f459b4923250ac2770578d036dbe4401f52a2",
-  "experiments/polymer_rl_judge/summarize.py": "7b05752512d912edf4a0a2886aae519b745f2dd5f3c594f29fe02966f43ee590",
+  "experiments/polymer_rl_judge/run_grid.py": "c1437cb362acee2b1a323215e24a7502dfc129d81381527ffd0b28b3517c24f0",
+  "experiments/polymer_rl_judge/summarize.py": "25bffb5dde93c82bb25b5556da4f9efed62758e1c106f0d4edc8e4e29b3e6de1",
   "experiments/polymer_rl_judge/test_reward.py": "c13dda1f7aa80a79f6e707a36d99026f533aadf0a18dc5728e813742d22808d5",
-  "experiments/polymer_rl_judge/watch_report.py": "67df25297dd2136c9feb69d09cbded576b0ec3eabd66f062476384e00bd47ed8"
+  "experiments/polymer_rl_judge/watch_report.py": "67df25297dd2136c9feb69d09cbded576b0ec3eabd66f062476384e00bd47ed8",
+  "experiments/polymer_rl_judge/test_selection.py": "37d5aea7821c601e7ffcc6000976a7b1a4aff2b0671968cb91812f2e3539e6b8",
+  "experiments/polymer_rl_judge/sync_selection.py": "b2318378b25ddb9e8a6961b6df56aace806dd0bd53c8c3562e83c010ab9a296c",
+  "experiments/polymer_rl_judge/select_and_continue.py": "b978486b52b5b8737d8260bee9f37f9f7c5677870f1683593a8dda80b451e082",
+  "experiments/polymer_rl_judge/test_judge_roles.py": "3dc8c209cb129ce95b49f3e52a6298dddf28d1096d77efb8a06f73e22d2e58e4",
+  "experiments/polymer_rl_judge/qwen_train_results/REPORT.md": "f56fa91e3dbd863764f5d7452d89d802bac7a524b6939d4438a718c6dfcab3ce",
+  "experiments/polymer_rl_judge/qwen_train_results/config.json": "7560db1cf4a1d0209ceaa7042eca82ab79c5d5a5d818a7f533c7539160a8b178",
+  "experiments/polymer_rl_judge/qwen_train_results/comparison.csv": "e3482e4b9b09b91759a647950043b7f1443d8bed914a00e903628a36b0a0025b",
+  "experiments/polymer_rl_judge/qwen_train_results/status.json": "13d00c26f87518f94ca6d415114b3ff0e70bc6a9d4a9c6d9b9a9c8b522e08eda"
 }

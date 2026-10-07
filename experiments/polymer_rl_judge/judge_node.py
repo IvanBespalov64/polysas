@@ -25,9 +25,12 @@ from experiments.polymer_rl_judge.reward import validate
 
 HOST = 'yagr@100.76.26.71'
 SOCKET = os.environ.get('POLYSAS_SSH_SOCKET','/tmp/polysas-4090-rl.sock')
-REMOTE_QUEUE = '/home/yagr/PolySAS/experiments/polymer_rl_judge/queue'
-TRAIN_MODEL = 'deepseek/deepseek-v4.1-flash'
-AUDIT_MODEL = 'qwen/qwen3.8-flash'
+REMOTE_QUEUE = os.environ.get('POLYSAS_JUDGE_QUEUE', '/home/yagr/PolySAS/experiments/polymer_rl_judge/queue')
+TRAIN_MODEL = os.environ.get('POLYSAS_TRAIN_JUDGE', 'deepseek/deepseek-v4.1-flash')
+AUDIT_MODEL = os.environ.get('POLYSAS_AUDIT_JUDGE', 'qwen/qwen3.8-flash')
+# Demonstrations follow the model, not its train/audit role; old labels remain compatible.
+DEMO_SHOTS = {'deepseek/deepseek-v4.1-flash': 21, 'qwen/qwen3.8-flash': 16}
+STATE = Path(os.environ.get('POLYSAS_JUDGE_STATE_DIR', str(HERE)))
 MANIFEST = json.loads((ROOT/'experiments/polymer_fewshot/prepared/manifest.json').read_text())
 MODELS = {'train':TRAIN_MODEL,'audit':AUDIT_MODEL}
 
@@ -43,7 +46,8 @@ class TransientJudgeError(RuntimeError):pass
 
 
 def main():
-    (HERE/'judge_node.pid').write_text(str(os.getpid()))
+    STATE.mkdir(parents=True, exist_ok=True)
+    (STATE/'judge_node.pid').write_text(str(os.getpid()))
     keys = json.loads(os.environ.pop('OPENROUTER_JUDGE_KEYS'))
     semaphores = [threading.Semaphore(12) for _ in keys]
     args = SimpleNamespace(max_tokens=16384,reasoning_tokens=1024)
@@ -57,10 +61,10 @@ def main():
     legacy = ROOT/'experiments/polymer_distillation/labels/qwen_train.jsonl'
     if legacy.exists():
         for row in map(json.loads,legacy.read_text().splitlines()):
-            if row.get('teacher') == TRAIN_MODEL and row.get('prediction'):
+            if row.get('teacher') == 'deepseek/deepseek-v4.1-flash' and row.get('teacher') in MODELS.values() and row.get('prediction'):
                 smiles = row.get('smiles')
                 if smiles and Chem.MolFromSmiles(smiles):
-                    cache.setdefault((TRAIN_MODEL,Chem.MolToSmiles(Chem.MolFromSmiles(smiles))),validate(row['prediction']))
+                    cache.setdefault((row['teacher'],Chem.MolToSmiles(Chem.MolFromSmiles(smiles))),validate(row['prediction']))
     lock = threading.Lock();cooldowns = {};counter = 0
     completed = 0;cost = 0.;start = time.monotonic()
     if cache_path.exists():
@@ -74,7 +78,7 @@ def main():
             for retry in range(3):
                 with lock:delay = max(0.,cooldowns.get(model,0)-time.monotonic())
                 if delay:time.sleep(delay)
-                request = body_for(model,examples(MANIFEST,42,16 if model == AUDIT_MODEL else 21),{'smiles':smiles},args)
+                request = body_for(model,examples(MANIFEST,42,DEMO_SHOTS.get(model,21)),{'smiles':smiles},args)
                 response = None;t0 = time.monotonic()
                 try:
                     response = request_json('https://openrouter.ai/api/v1/chat/completions',key,request,timeout=300)
@@ -97,7 +101,7 @@ def main():
         raise failure(json.dumps({'model':model,'error':error},ensure_ascii=False))
     pool = cf.ThreadPoolExecutor(max_workers=36)
     pending = {};requests = {};errors = {};retry_after = {};transient_retries = 0
-    print('JUDGE_NODE_READY cache',len(cache),'workers',36,'DeepSeek train, Qwen audit',flush=True)
+    print('JUDGE_NODE_READY cache',len(cache),'workers',36,'train',TRAIN_MODEL,'audit',AUDIT_MODEL,flush=True)
     last_status = 0
     while True:
         for pair,future in list(pending.items()):
@@ -137,15 +141,20 @@ def main():
             code = ("import pathlib,json,sys; p=pathlib.Path("+repr(REMOTE_QUEUE)+"); r=json.load(sys.stdin); "
                     "t=p/'done'/(r['id']+'.tmp'); t.write_text(json.dumps(r)); t.replace(p/'done'/(r['id']+'.json')); "
                     "(p/'inbox'/(r['id']+'.json')).unlink(missing_ok=True)")
-            remote(code,json.dumps(result))
-            with (HERE/'served_requests.jsonl').open('a') as f:
+            try:
+                remote(code,json.dumps(result))
+            except (subprocess.SubprocessError, OSError) as exc:
+                # Delivery is idempotent; retain the request and cached labels on disconnect.
+                print('RESULT_DELIVERY_RETRY', type(exc).__name__, flush=True)
+                continue
+            with (STATE/'served_requests.jsonl').open('a') as f:
                 f.write(json.dumps(row|{'result':result,'served':time.time()})+'\n')
             del requests[request_id]
         if time.monotonic()-last_status > 15:
             status = {'completed_new_labels':completed,'cached_labels':len(cache),'pending_labels':len(pending),
                       'waiting_batches':len(requests),'reported_api_cost':cost,'elapsed_seconds':time.monotonic()-start,
                       'train_model':TRAIN_MODEL,'audit_model':AUDIT_MODEL,'workers':36,'errors':len(errors),'transient_retries':transient_retries,'updated_at':time.time()}
-            dump(HERE/'judge_status.json',status);print('JUDGE_STATUS',json.dumps(status),flush=True);last_status = time.monotonic()
+            dump(STATE/'judge_status.json',status);print('JUDGE_STATUS',json.dumps(status),flush=True);last_status = time.monotonic()
         time.sleep(2)
 
 

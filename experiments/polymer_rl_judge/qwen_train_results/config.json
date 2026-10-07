@@ -1,0 +1,32 @@
+{
+  "phase": "qwen_train_seed42",
+  "steps": 24,
+  "batch_size": 16,
+  "final_samples": 256,
+  "seed": 42,
+  "parallel_gpu_jobs": 3,
+  "weights": [
+    0.2,
+    0.35,
+    0.2,
+    0.25
+  ],
+  "arms": [
+    [
+      "grpo",
+      "weighted"
+    ],
+    [
+      "grpo",
+      "q1"
+    ],
+    [
+      "ppo",
+      "mean"
+    ]
+  ],
+  "train_judge": "qwen/qwen3.8-flash",
+  "audit_judge": "deepseek/deepseek-v4.1-flash",
+  "interpretation": "Pilot, one seed. Utility mapping/weights are hypotheses. Audit is another LLM, not experimental synthesis or expert validation.",
+  "mean_sum": "sum=4*mean; same ranking. GRPO standardized advantages and DPO preference pairs are scale invariant; PPO critic is not."
+}

@@ -58,13 +58,22 @@ def prior_sample(out,n):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--smoke',action='store_true');p.add_argument('--steps',type=int,default=24)
     p.add_argument('--final-samples',type=int,default=64);p.add_argument('--seed',type=int,default=42)
-    args=p.parse_args();tag='smoke' if args.smoke else 'pilot_seed42'
+    p.add_argument('--tag');p.add_argument('--arms',nargs='+',help='Explicit METHOD_PROFILE conditions')
+    args=p.parse_args();tag=args.tag or ('smoke' if args.smoke else 'pilot_seed42')
+    if Path(tag).name != tag or tag in ['.', '..']:p.error('tag must be a directory name')
+    if args.steps < 1 or args.final_samples < 1:p.error('steps and final-samples must be positive')
     base=ROOT/'results_v3/llm_judge_rl'/tag;base.mkdir(parents=True,exist_ok=True)
     run_list=[(method,profile) for method in ['grpo','ppo','dpo'] for profile in (['weighted'] if args.smoke else ['mean','sum','weighted'])]
     if not args.smoke:run_list.extend(('grpo',q) for q in ['q1','q2','q3','q4'])
+    if args.arms:
+        allowed=set(run_list)
+        try:run_list=[tuple(arm.split('_',1)) for arm in args.arms]
+        except ValueError:p.error('invalid arm')
+        if any(arm not in allowed for arm in run_list) or len(set(run_list))!=len(run_list):p.error('invalid or duplicate arm')
     config={'phase':tag,'steps':1 if args.smoke else args.steps,'batch_size':8 if args.smoke else 16,
             'final_samples':8 if args.smoke else args.final_samples,'seed':args.seed,'parallel_gpu_jobs':3,
-            'weights':list(WEIGHTS),'arms':run_list,'train_judge':'deepseek/deepseek-v4.1-flash','audit_judge':'qwen/qwen3.8-flash',
+            'weights':list(WEIGHTS),'arms':run_list,'train_judge':os.environ.get('POLYSAS_TRAIN_JUDGE','deepseek/deepseek-v4.1-flash'),
+            'audit_judge':os.environ.get('POLYSAS_AUDIT_JUDGE','qwen/qwen3.8-flash'),
             'interpretation':'Pilot, one seed. Utility mapping/weights are hypotheses. Audit is another LLM, not experimental synthesis or expert validation.',
             'mean_sum':'sum=4*mean; same ranking. GRPO standardized advantages and DPO preference pairs are scale invariant; PPO critic is not.'}
     (base/'config.json').write_text(json.dumps(config,indent=2));results={}
