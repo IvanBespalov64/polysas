@@ -1,0 +1,127 @@
+{
+  "descriptors_valid_only": {
+    "before": {
+      "molecular_weight": {
+        "mean": 405.16716925700274,
+        "sd": 282.2448176171203
+      },
+      "logp": {
+        "mean": 6.947077146814409,
+        "sd": 6.827540934141139
+      },
+      "tpsa": {
+        "mean": 39.477867036011084,
+        "sd": 29.454187426345843
+      },
+      "rings": {
+        "mean": 1.0277008310249307,
+        "sd": 1.991479768094723
+      },
+      "rotatable_bonds": {
+        "mean": 17.75623268698061,
+        "sd": 13.420799633988388
+      },
+      "heavy_atoms": {
+        "mean": 27.157894736842106,
+        "sd": 19.12040866981747
+      }
+    },
+    "after": {
+      "molecular_weight": {
+        "mean": 359.8194407251469,
+        "sd": 213.61811093290876
+      },
+      "logp": {
+        "mean": 5.757217867036014,
+        "sd": 5.103356183961061
+      },
+      "tpsa": {
+        "mean": 44.11130193905817,
+        "sd": 27.80315675335751
+      },
+      "rings": {
+        "mean": 0.7285318559556787,
+        "sd": 1.6738134027295108
+      },
+      "rotatable_bonds": {
+        "mean": 16.14404432132964,
+        "sd": 10.012528121185827
+      },
+      "heavy_atoms": {
+        "mean": 24.099722991689752,
+        "sd": 14.74740316802503
+      }
+    }
+  },
+  "before_unique": 352,
+  "after_unique": 351,
+  "shared_unique": 193,
+  "gallery_selection": "Highest nearest-neighbour similarity with diversity thinning; independent of reward delta.",
+  "pairs": [
+    {
+      "before_smiles": "*CCCCCCCCCCCCCCCCCCCCCCCCNC(=O)CCCCCCCCCCCCCCC(=O)N*",
+      "after_smiles": "*CCCCNC(=O)CCCCCCCCCCCCCCCCCCCCCCC(=O)N*",
+      "tanimoto": 1.0,
+      "before_score": 0.95,
+      "after_score": 0.9500000000000001,
+      "score_delta": 1.1102230246251565e-16
+    },
+    {
+      "before_smiles": "*CCCCCCCCCCCNC(=O)NCCCCNC(=O)N*",
+      "after_smiles": "*CCCCCCNC(=O)NCCCCCCCCCCCNC(=O)N*",
+      "tanimoto": 1.0,
+      "before_score": 0.8166666666666667,
+      "after_score": 0.9083333333333333,
+      "score_delta": 0.09166666666666667
+    },
+    {
+      "before_smiles": "*CCCCCCCCCCNC(=O)CC/C=C/CC(=O)N*",
+      "after_smiles": "*CCCCCCCNC(=O)CC/C=C/CC(=O)N*",
+      "tanimoto": 1.0,
+      "before_score": 0.9500000000000001,
+      "after_score": 0.8916666666666666,
+      "score_delta": -0.05833333333333346
+    },
+    {
+      "before_smiles": "*CCCCCCCCCCNC(=O)CCCCCCC(C)C(=O)N*",
+      "after_smiles": "*CCCCNC(=O)CCCCCCCCC(C)C(=O)N*",
+      "tanimoto": 1.0,
+      "before_score": 0.7666666666666666,
+      "after_score": 0.925,
+      "score_delta": 0.15833333333333344
+    },
+    {
+      "before_smiles": "*CCCCCCCCCCOC(=O)CCCCCCCCCCCCC(=O)O*",
+      "after_smiles": "*CCCCCCCCOC(=O)CCCCCC(=O)O*",
+      "tanimoto": 1.0,
+      "before_score": 0.9083333333333333,
+      "after_score": 1.0,
+      "score_delta": 0.09166666666666667
+    },
+    {
+      "before_smiles": "*CCCCCCCCNC(=O)CCCCCCCCCCCCCCC(F)(F)C(F)(F)C(=O)N*",
+      "after_smiles": "*CCCCCCCCNC(=O)CCCCCCC(F)(F)C(F)(F)C(=O)N*",
+      "tanimoto": 1.0,
+      "before_score": 0.8166666666666667,
+      "after_score": 0.8416666666666668,
+      "score_delta": 0.025000000000000133
+    },
+    {
+      "before_smiles": "*N=P(*)(CC)CCCCCC",
+      "after_smiles": "*N=P(*)(CC)CCCCCCC",
+      "tanimoto": 1.0,
+      "before_score": 0.7833333333333334,
+      "after_score": 0.8166666666666667,
+      "score_delta": 0.033333333333333215
+    },
+    {
+      "before_smiles": "*N=P(*)(CCCC)NCCCCCC",
+      "after_smiles": "*N=P(*)(CCCC)NCCCCCCCC",
+      "tanimoto": 1.0,
+      "before_score": 0.6333333333333333,
+      "after_score": 0.425,
+      "score_delta": -0.20833333333333331
+    }
+  ],
+  "interpretation": "Independent generated structures, not a chemical transformation or a matched causal edit."
+}

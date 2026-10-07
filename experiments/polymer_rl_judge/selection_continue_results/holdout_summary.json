@@ -1,0 +1,28 @@
+{
+  "before": {
+    "qwen_mean": 0.5858072916666667,
+    "deepseek_mean": 0.5786024305555555,
+    "committee_mean": 0.5822048611111111,
+    "committee_seed_sd": 0.017512698133127714,
+    "qwen_seed_sd": 0.022433274783038692,
+    "deepseek_seed_sd": 0.01523010831752116,
+    "valid": 0.9401041666666666,
+    "unique_valid": 0.9888406406125975,
+    "intdiv": 0.8055866752999292,
+    "n": 384,
+    "eligible": true
+  },
+  "after": {
+    "qwen_mean": 0.6734374999999999,
+    "deepseek_mean": 0.6477864583333333,
+    "committee_mean": 0.6606119791666666,
+    "committee_seed_sd": 0.015298648027069626,
+    "qwen_seed_sd": 0.017042375793874864,
+    "deepseek_seed_sd": 0.013723859503122906,
+    "valid": 0.9401041666666666,
+    "unique_valid": 0.9943973634651601,
+    "intdiv": 0.7694858642651461,
+    "n": 384,
+    "eligible": true
+  }
+}

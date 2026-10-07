@@ -1,0 +1,17 @@
+{
+  "model": "old_sft",
+  "checkpoint": "results_v3/poge_sft_dpo_good325/sft",
+  "metrics": {
+    "qwen_mean": 0.5950086805555556,
+    "deepseek_mean": 0.5794270833333333,
+    "committee_mean": 0.5872178819444445,
+    "committee_seed_sd": 0.006015122371077273,
+    "qwen_seed_sd": 0.013505518995227053,
+    "deepseek_seed_sd": 0.02527115321657945,
+    "valid": 0.96875,
+    "unique_valid": 0.9866871479774706,
+    "intdiv": 0.8046629916037941,
+    "n": 384,
+    "eligible": true
+  }
+}

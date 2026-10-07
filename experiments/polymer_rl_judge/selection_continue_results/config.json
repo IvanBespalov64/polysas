@@ -1,0 +1,55 @@
+{
+  "models": {
+    "original_gpt2": "poge/data/sft",
+    "old_sft": "results_v3/poge_sft_dpo_good325/sft",
+    "old_grpo": "results_v3/poge_grpo_good325/best_agent",
+    "old_grpo_kl": "results_v3/poge_grpo_extract_klt28_v2/best_agent",
+    "deep_grpo_weighted": "results_v3/llm_judge_rl/pilot_seed42/grpo_weighted/best_agent",
+    "deep_grpo_q1": "results_v3/llm_judge_rl/pilot_seed42/grpo_q1/best_agent",
+    "deep_ppo_mean": "results_v3/llm_judge_rl/pilot_seed42/ppo_mean/best_agent",
+    "qwen_grpo_weighted": "results_v3/llm_judge_rl/qwen_train_seed42/grpo_weighted/best_agent",
+    "qwen_grpo_q1": "results_v3/llm_judge_rl/qwen_train_seed42/grpo_q1/best_agent",
+    "qwen_ppo_mean": "results_v3/llm_judge_rl/qwen_train_seed42/ppo_mean/best_agent"
+  },
+  "selection_seeds": [
+    17001,
+    42001,
+    123001
+  ],
+  "holdout_seeds": [
+    17002,
+    42002,
+    123002
+  ],
+  "n_per_seed": 128,
+  "selection": "Mean of Qwen and DeepSeek weighted utilities, with invalid=0; maximal among eligible.",
+  "eligibility": {
+    "valid_min": 0.8,
+    "canonical_unique_valid_min": 0.9,
+    "intdiv_min": 0.7
+  },
+  "continuation": {
+    "algorithm": "GRPO",
+    "teacher": "qwen/qwen3.8-flash",
+    "reward": "weighted",
+    "steps": 48,
+    "batch_size": 16,
+    "lr": 2e-06,
+    "kl_coef": 0.05,
+    "reference": "original PoGE prior",
+    "evaluation_checkpoint": "ckpt_step_0048"
+  },
+  "warning": "Generation seeds only; one training seed. Judges are not human ground truth. Candidate selection is exploratory.",
+  "checkpoint_sha256": {
+    "original_gpt2": "2189561efe4e4c902d0521c29b1f0ec3cddc52a5a5c07d06323a87d9ccb7b1d4",
+    "old_sft": "f0dae855825fde6826a00ad7cd01b0b8d095e56d9071c9eefd9e02bf6db195eb",
+    "old_grpo": "cded0e69a2d86f86e8e803232b7f5554c08b8d9349703f6075ed71b1ae7f79a1",
+    "old_grpo_kl": "1575336a42ba224af25fccebbf499bdaeda41f61af2320de9cbda4013fc2ffb7",
+    "deep_grpo_weighted": "656b7d4419538528a4fbdcbef3a00ece51cfd17a1ec072db721771dddd014d28",
+    "deep_grpo_q1": "6b5cc160c7f56207097c3d61f2358ab211c6f2b28a8db613bebef311f3e1da0b",
+    "deep_ppo_mean": "6b863977548fa01b1c085e5d209d0c05c6d4879d717f74c57f632ad2fffcbabb",
+    "qwen_grpo_weighted": "8131363c6d9a29d99675ce24c186664c226badf4b64eb5bcfbaa5914fd47128e",
+    "qwen_grpo_q1": "0ca7b85503e6636301638deae4d73b180cb7d4d941d5314f041010c21799aeb5",
+    "qwen_ppo_mean": "344b36652a17b626259bf7c7f1cb952d38ef72ae3f4d7184aaad6b628a1f3946"
+  }
+}

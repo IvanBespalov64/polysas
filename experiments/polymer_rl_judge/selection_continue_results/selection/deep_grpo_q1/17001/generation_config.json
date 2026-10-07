@@ -1,0 +1,9 @@
+{
+  "seed": 17001,
+  "n": 128,
+  "checkpoint": "/home/yagr/PolySAS/results_v3/llm_judge_rl/pilot_seed42/grpo_q1/best_agent",
+  "temperature": 1.2,
+  "top_p": 0.984812443971915,
+  "top_k": 398,
+  "max_new_tokens": 255
+}

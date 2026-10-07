@@ -1,0 +1,9 @@
+{
+  "seed": 17002,
+  "n": 128,
+  "checkpoint": "/home/yagr/PolySAS/results_v3/poge_sft_dpo_good325/sft",
+  "temperature": 1.2,
+  "top_p": 0.984812443971915,
+  "top_k": 398,
+  "max_new_tokens": 255
+}

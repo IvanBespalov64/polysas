@@ -1,0 +1,55 @@
+{
+  "n": 128,
+  "valid_fraction": 0.8203125,
+  "unique_fraction": 0.9921875,
+  "train": {
+    "per_question_utility": [
+      0.40104166666666674,
+      0.39322916666666674,
+      0.392578125,
+      0.3958333333333334
+    ],
+    "mean_reward": 0.3956705729166667,
+    "sum_reward": 1.5826822916666665,
+    "weighted_reward": 0.3953125,
+    "strict_feasibility_rate": 0.3828125,
+    "refusal_reason_counts": {
+      "1": 59,
+      "2": 23,
+      "4": 11,
+      "6": 3,
+      "5": 1,
+      "7": 5,
+      "9": 1,
+      "10": 2
+    },
+    "uncertain_counts": {}
+  },
+  "audit": {
+    "per_question_utility": [
+      0.4609374999999999,
+      0.40885416666666663,
+      0.396484375,
+      0.39322916666666663
+    ],
+    "mean_reward": 0.4148763020833333,
+    "sum_reward": 1.6595052083333335,
+    "weighted_reward": 0.412890625,
+    "strict_feasibility_rate": 0.40625,
+    "refusal_reason_counts": {
+      "1": 55,
+      "2": 16,
+      "8": 1,
+      "4": 9,
+      "6": 9,
+      "7": 11,
+      "5": 4
+    },
+    "uncertain_counts": {}
+  },
+  "diversity": {
+    "canonical_unique_valid": 104,
+    "canonical_unique_fraction_valid": 0.9904761904761905,
+    "internal_diversity_valid": 0.8741159209972416
+  }
+}
