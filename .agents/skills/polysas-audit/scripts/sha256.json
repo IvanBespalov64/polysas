@@ -1,0 +1,10 @@
+{
+  "dpo_epoch_0.pt": "2778d02940f3a10013a29e1ed553dd3d13810a6ae6f24a2539bc69448768850a",
+  "dpo_epoch_1.pt": "25159cbc4fffef5310a92ebd86061d88beb03aa3cebaa973d1a031de5984446a",
+  "dpo_epoch_2.pt": "0f9e9362cc5ae12040d81a8ae5af6aaa593f462cbfe360de3b150af1f65492a7",
+  "model_poge_grok_grpo_step48.safetensors": "bb6ce13284488dfca34ad9a81c33eab6bae782122a8025c0bf792a9709ed79c4",
+  "model_poge_qwen_step48.safetensors": "3a469eb212095dda03fb71c1ded23372fd00d20aa114dce12ae204322e86d7c5",
+  "model_poge_released.safetensors": "2189561efe4e4c902d0521c29b1f0ec3cddc52a5a5c07d06323a87d9ccb7b1d4",
+  "model_poge_sbs_dpo.pt": "25159cbc4fffef5310a92ebd86061d88beb03aa3cebaa973d1a031de5984446a",
+  "smiles_bpe_tokenizer_543.model": "c03f611dc4783550da51bfa2f8798e1cceea407e1d05190d7a886462a54f87f3"
+}
