@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polymer feasibility review</title>
+<style>
+body{max-width:1100px;margin:3vh auto;padding:0 3%;font:17px/1.45 system-ui;color:#183146}
+nav,#structures{display:flex;align-items:center;gap:16px;justify-content:space-between}
+article{flex:1;min-width:0;text-align:center}img{width:100%;display:block}
+small{overflow-wrap:anywhere}button,select{font:inherit;border:1px solid #bacbd8;border-radius:6px;padding:8px;max-width:100%}
+button{color:white;background:#13605e;cursor:pointer}button:disabled{opacity:.4}
+label{display:block;margin:16px 0}select{display:block;margin-top:6px;background:white}
+progress{width:100%;accent-color:#13605e}h2{margin-bottom:0}
+</style>
+<nav><strong>Polymer feasibility review</strong><span id="status"></span><button id="save">Export answers</button></nav>
+<progress></progress><p>Each * marks a chain attachment point. Evaluate the intended polymer, considering monomers, selectivity and laboratory feasibility.</p>
+<div id="structures"></div><div id="questions"></div>
+<nav><button id="back">Previous</button><span id="position"></span><button id="next">Next</button></nav>
+<p id="note">Keep this page open until you export. Progress is saved locally when supported by the browser.</p>
+<script>
+const data=PACKET_JSON;
+const el=id=>document.getElementById(id);
+let answers=data.rows.map(()=>data.questions.map(()=>"")), index=0;
+try {answers=JSON.parse(localStorage.getItem(data.id))||answers;} catch {}
+const complete=row=>row.every(Boolean);
+function update(){
+ const count=answers.filter(complete).length;
+ el("status").textContent=count+" of "+answers.length+" completed";
+ document.querySelector("progress").value=count/answers.length;
+ el("save").disabled=count!==answers.length;
+ el("next").disabled=index===answers.length-1||!complete(answers[index]);
+ el("back").disabled=index===0;
+ try{localStorage.setItem(data.id,JSON.stringify(answers))}catch{el("note").textContent="Local storage unavailable. Export before closing."}
+}
+function show(){
+ el("position").textContent="Item "+(index+1)+" / "+answers.length;
+ el("structures").replaceChildren();el("questions").replaceChildren();
+ data.rows[index].forEach((item,i)=>{
+ const panel=document.createElement("article");
+ if(data.rows[index].length===2)panel.textContent=i?"B":"A";
+ if(item.image){const img=new Image();img.src="data:image/png;base64,"+item.image;img.alt=item.smiles;panel.append(img)}
+ else panel.append(" Structure could not be rendered. Review the supplied SMILES. ");
+ const smiles=document.createElement("small");smiles.textContent=item.smiles;panel.append(smiles);el("structures").append(panel)});
+ data.questions.forEach((q,i)=>{
+ const label=document.createElement("label");label.textContent=q.text_en;
+ const select=document.createElement("select");select.add(new Option("Choose an answer",""));
+ Object.entries(q.options).forEach(([k,v])=>select.add(new Option(v,k)));
+ select.value=answers[index][i];select.onchange=()=>{answers[index][i]=select.value;update()};
+ label.append(select);el("questions").append(label)});
+ update();
+}
+el("back").onclick=()=>{index--;show()};el("next").onclick=()=>{index++;show()};
+el("save").onclick=()=>{
+ const link=document.createElement("a");link.download=data.id+".json";
+ link.href=URL.createObjectURL(new Blob([JSON.stringify({id:data.id,answers})],{type:"application/json"}));
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
+show();
+</script></html>
